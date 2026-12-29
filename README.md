@@ -2,7 +2,7 @@
 
 > 零依赖、跨平台的局域网文件传输工具。设备间互传任意文件，无需安装客户端。
 
-[![Build & Release](https://github.com/WD-CHINA/lan-image-server/actions/workflows/build.yml/badge.svg)](https://github.com/WD-CHINA/lan-image-server/actions/workflows/build.yml)
+[![Build & Release](https://github.com/DeepLearningConsole/lan-image-server/actions/workflows/build.yml/badge.svg)](https://github.com/DeepLearningConsole/lan-image-server/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ## ✨ 特性
@@ -18,7 +18,7 @@
 
 ### 下载
 
-前往 [Releases](https://github.com/WD-CHINA/lan-image-server/releases) 下载对应平台的可执行文件：
+前往 [Releases](https://github.com/DeepLearningConsole/lan-image-server/releases) 下载对应平台的可执行文件：
 
 | 平台 | 文件 |
 |------|------|
@@ -69,7 +69,7 @@ chmod +x lan-image-server-*
 需要 [Node.js 22+](https://nodejs.org/) 和 npm。
 
 ```bash
-git clone https://github.com/WD-CHINA/lan-image-server.git
+git clone https://github.com/DeepLearningConsole/lan-image-server.git
 cd lan-image-server
 
 npm install        # 安装依赖

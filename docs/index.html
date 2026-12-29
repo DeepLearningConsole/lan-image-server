@@ -203,7 +203,7 @@
   <!-- Build from source -->
   <div class="section">
     <h2>从源码构建</h2>
-    <pre><code>git clone https://github.com/WD-CHINA/lan-image-server.git
+    <pre><code>git clone https://github.com/DeepLearningConsole/lan-image-server.git
 cd lan-image-server
 npm install
 npm run build    # 构建当前平台的可执行文件
@@ -213,9 +213,9 @@ npm run dev      # 开发模式运行</code></pre>
   <!-- Footer -->
   <footer>
     <p>
-      <a href="https://github.com/WD-CHINA/lan-image-server">GitHub</a> ·
-      <a href="https://github.com/WD-CHINA/lan-image-server/releases">Releases</a> ·
-      <a href="https://github.com/WD-CHINA/lan-image-server/issues">Issues</a>
+      <a href="https://github.com/DeepLearningConsole/lan-image-server">GitHub</a> ·
+      <a href="https://github.com/DeepLearningConsole/lan-image-server/releases">Releases</a> ·
+      <a href="https://github.com/DeepLearningConsole/lan-image-server/issues">Issues</a>
     </p>
     <p style="margin-top: 8px;">MIT License · Made with Node.js SEA</p>
   </footer>
@@ -225,7 +225,7 @@ npm run dev      # 开发模式运行</code></pre>
 <script>
 // 从 GitHub API 获取最新 Release 下载链接
 (async () => {
-  const API = "https://api.github.com/repos/WD-CHINA/lan-image-server/releases/latest";
+  const API = "https://api.github.com/repos/DeepLearningConsole/lan-image-server/releases/latest";
   try {
     const res = await fetch(API);
     if (!res.ok) throw new Error("No releases");
@@ -251,7 +251,7 @@ npm run dev      # 开发模式运行</code></pre>
     }
   } catch (e) {
     const fallbackIds = ["dl-win", "dl-mac-arm", "dl-linux"];
-    const releasesUrl = "https://github.com/WD-CHINA/lan-image-server/releases";
+    const releasesUrl = "https://github.com/DeepLearningConsole/lan-image-server/releases";
     for (const id of fallbackIds) {
       const el = document.getElementById(id);
       if (el) { el.textContent = "前往 Releases"; el.href = releasesUrl; el.classList.remove("disabled"); }
